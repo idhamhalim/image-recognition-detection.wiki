@@ -121,3 +121,8 @@ substitute 4 by output of nproc
 
 `sudo ldconfig`
 
+andd you're done !
+
+### REFERENCES
+
+https://www.learnopencv.com/install-opencv3-on-ubuntu/
