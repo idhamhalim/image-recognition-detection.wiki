@@ -1,6 +1,7 @@
 # Welcome to the image-recognition-detection wiki!
 
 ## Installing Dependencies !
+`pip install -r requirements.txt`
 
 ## Install OpenCV3
 
